@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+   background: linear-gradient(
+    to left,
+    rgb(171, 196, 240),
+    rgba(255, 255, 255, 1)
+);
+overflow: hidden;
+}
+
+.Navbar{
+    height: 10vh;
+    width: 100%;
+    background-color: rgb(87, 130, 211);
+    color: white;
+    padding: 20px;
+}
+
+.logo{
+    display: inline-block;
+    vertical-align: top; 
+}
+
+.logo img{
+    height: 55px;
+    width: 70px;
+    position: relative;
+    top: -12px;
+    left: 40px;
+    border-radius: 30px;
+}
+.Navbar ul{
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 350px;
+}
+
+.Navbar ul li{
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.usr{
+background-color: cornflowerblue;
+color: aliceblue;
+display: inline;
+position: relative;
+font-size: 25px;
+font-weight: bolder;
+border-radius: 50px;
+padding: 15px;
+left: 300px;
+}
+
+.leftdiv{
+    height: 100vh;
+    width: 40%;
+    /* border: 2px solid black; */
+    margin-left: 100px;
+    float: left;
+}
+h1{
+    font-size: 55px;
+    padding-top: 100px;
+    display: block;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 15px;
+    font-weight: 100;
+    font-size: large;
+    color: rgb(58, 99, 99);
+}
+ button{
+    height: 50px;
+    width: 250px;
+    background-color: rgb(52, 52, 212);
+    font-size: 20px;
+    font-weight: bold;
+    color: aliceblue;
+    border-radius: 50px;
+    position: relative;
+    left: 100px;
+    top: 10px;
+    border: 2px solid rgb(91, 157, 219);
+}
+ .rightdiv {
+    width: 40%;
+    height: 90vh;
+    float: right;
+    margin-right: 50px;
+}
+.rightdiv img{
+    height: auto;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 50px;
+}
